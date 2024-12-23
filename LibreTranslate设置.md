@@ -12,7 +12,7 @@
 安装完毕后, 请克隆[LibreTranslate](https://github.com/LibreTranslate/LibreTranslate)仓库到本地 或者 下载仓库中的源代码到本地。 
 
 - (可选) 如果可用，您可以启用硬件加速（如果所有软件都是最新的，Windows用户则无需安装任何额外软件，Linux用户则必须安装 GPU容器工具包）。在运行脚本（`run.bat` 或 `run.sh`）中的`docker run`后插入`--gpus=all`选项以启用硬件加速。
-- （可选）在 run.bat/run.sh 后插入其他参数，例如 --port 80（用于HTTP, 软件默认是5000）、--disable-web-ui（用于关闭网页演示并仅保留 API）。
+- （可选）在 run.bat/run.sh 后插入其他参数，例如 `--port 80`（用于HTTP, 软件默认是5000）、`--disable-web-ui`（用于关闭网页演示并仅保留 API）。
 
 然后，通过运行 `run.bat` 或 `run.sh` 文件使用 Docker 运行模型。
 
