@@ -11,7 +11,7 @@ I will document the way I found the most simple and best performing here. Instal
 Then, clone the [LibreTranslate](https://github.com/LibreTranslate/LibreTranslate) repository or download the repository source code. 
 
 - (Optional) You could enable hardware acceleration if available (not required to install anything extra if all software is up-to-date for Windows, have to install GPU container toolkit for Linux). Insert the "--gpus=all" option after "docker run" in the run script (run.bat or run.sh) to use hardware acceleration.
-- (Optional) Insert other parameters after run.bat/run.sh, such as --port 80 (For HTTP), --disable-web-ui (For disabling the webpage demo and only retaining the API).
+- (Optional) Insert other parameters after run.bat/run.sh, such as --port 80 (For HTTP, default port is 5000), --disable-web-ui (For disabling the webpage demo and only retaining the API).
 
 Then, run the model using Docker by running the run.bat or run.sh file. 
 
